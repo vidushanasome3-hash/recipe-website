@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Browse approachable recipes for breakfast, lunch, dinner and dessert.">
+<title>The Saffron Table</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fbf7ee;--ink:#28251e;--muted:#655d50;--rust:#9e4028;--line:#e5dac8;--serif:"Playfair Display",Georgia,serif}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif}button,a{color:inherit}button{font:inherit;cursor:pointer}a{text-decoration:none}button:focus-visible,a:focus-visible{outline:3px solid #b65a34;outline-offset:4px}.wrap{width:min(1200px,calc(100% - 80px));margin:auto}header{border-bottom:1px solid var(--line)}header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:80px}.brand{font:700 27px var(--serif);white-space:nowrap}.sprig{color:var(--rust);margin-right:8px}nav{display:flex;gap:clamp(14px,3vw,36px);align-items:center;overflow:auto;scrollbar-width:thin}nav a{white-space:nowrap;font-size:15px;font-weight:600;padding:10px 1px;border-bottom:2px solid transparent}nav a[aria-current]{color:var(--rust);border-color:var(--rust)}.hero{margin-top:30px;min-height:460px;border-radius:18px;overflow:hidden;position:relative;isolation:isolate;background:#30231a;display:flex;align-items:center;color:#fff9ed;padding:clamp(30px,5.5vw,74px)}.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:65% 50%;z-index:-2}.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#17120eea 0%,#17120e9c 39%,#17120e10 78%)}.hero-content{max-width:620px}.eyebrow{font-size:13px;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--rust);margin:0 0 10px}.hero .eyebrow{color:#f9c47e}h1,h2,h3{font-family:var(--serif);margin:0;line-height:1.09}h1{font-size:clamp(46px,6vw,82px);letter-spacing:-.045em}h2{font-size:clamp(36px,4vw,53px);letter-spacing:-.035em}h3{font-size:27px;letter-spacing:-.02em}.hero p:not(.eyebrow){max-width:345px;font-size:17px;line-height:1.6;margin:18px 0 24px}.primary{border:0;border-radius:6px;background:#f3c789;color:#282016;padding:13px 20px;font-weight:700}.primary:hover{background:#ffdbab}.section{padding:44px 0 60px;scroll-margin-top:16px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:23px}.section-head p:last-child{margin:0;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.card{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fffaf1;position:relative}.card img{display:block;width:100%;aspect-ratio:1.65;object-fit:cover;background:#e6cead}.card section{padding:18px 19px 20px}.card .meta{color:var(--muted);margin:10px 0 0;font-size:14px}.card button{border:0;background:none;text-align:left;padding:0}.card button:after{content:"";position:absolute;inset:0}.card:hover h3{color:var(--rust)}footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}footer .brand{font-size:20px;color:var(--ink)}dialog{width:min(720px,calc(100% - 24px));max-height:90dvh;border:1px solid var(--line);padding:0;border-radius:16px;background:var(--paper);color:var(--ink)}dialog::backdrop{background:#20160fbb}.recipe-image{width:100%;height:200px;object-fit:cover;display:block}.recipe-body{padding:clamp(20px,4vw,34px)}.close{position:absolute;right:12px;top:12px;border:0;border-radius:100%;background:var(--paper);width:42px;height:42px;font-size:26px}.recipe-body .meta{color:var(--muted)}.recipe-columns{display:grid;grid-template-columns:1fr 1.55fr;gap:24px;margin-top:24px}.recipe-columns li{padding-bottom:9px;line-height:1.45}.recipe-columns ul,.recipe-columns ol{padding-left:20px}body:has(dialog[open]){overflow:hidden}@media(max-width:760px){.wrap{width:calc(100% - 32px)}header .wrap{align-items:flex-start;flex-direction:column;gap:4px;padding-top:13px}nav{width:100%}.hero{min-height:390px;margin-top:18px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section-head{align-items:flex-start;flex-direction:column}}@media(max-width:510px){.grid,.recipe-columns{grid-template-columns:1fr}.recipe-columns{gap:8px}.hero:after{background:linear-gradient(90deg,#17120eea,#17120e40)}.hero{padding:26px}footer .wrap{flex-wrap:wrap}}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap">
+<a class="brand" href="./"><span class="sprig" aria-hidden="true">✿</span>The Saffron Table</a>
+<nav aria-label="Recipe categories">
+<a href="#recipes" data-category="All" aria-current="true">All recipes</a>
+<a href="#breakfast" data-category="Breakfast">Breakfast</a>
+<a href="#lunch" data-category="Lunch">Lunch</a>
+<a href="#dinner" data-category="Dinner">Dinner</a>
+<a href="#dessert" data-category="Dessert">Dessert</a>
+</nav>
+</div></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="feature-title">
+<img src="pasta.jpg" alt="">
+<div class="hero-content"><p class="eyebrow">Featured recipe</p><h1 id="feature-title">Tomato &amp;<br>Burrata Pasta</h1><p>Blistered cherry tomatoes, fresh basil and creamy burrata make a 30-minute dinner.</p><button class="primary" type="button" data-recipe="pasta">View recipe</button></div>
+</section>
+<section id="recipes" class="section" aria-labelledby="collection">
+<div class="section-head"><div><p class="eyebrow">The recipe collection</p><h2 id="collection">Explore recipes</h2></div><p id="count" aria-live="polite"></p></div>
+<div class="grid" id="cards"></div>
+</section>
+</main>
+<footer><div class="wrap"><span class="brand"><span class="sprig" aria-hidden="true">✿</span>The Saffron Table</span><a href="#top">Back to top</a></div></footer>
+<dialog id="recipe" aria-labelledby="recipe-title"><button class="close" aria-label="Close recipe" type="button" autofocus>×</button><div id="recipe-content"></div></dialog>
+<script>
+const recipes = [
+  {
+    id: 'pancakes', name: 'Blueberry Ricotta Pancakes', category: 'Breakfast', time: 25, serves: 4,
+    ingredients: ['150 g plain flour', '2 tsp baking powder', '1 tbsp caster sugar', '¼ tsp fine salt', '2 eggs', '180 ml milk', '125 g ricotta', '125 g blueberries', 'Butter for frying', 'Maple syrup to serve'],
+    steps: ['Whisk the flour, baking powder, sugar and salt together. In a second bowl, whisk the eggs, milk and ricotta.', 'Stir the wet ingredients into the dry ingredients until just combined, then fold in the blueberries.', 'Heat a lightly buttered frying pan over medium heat. Add about 60 ml batter per pancake. Cook for 2–3 minutes until bubbles appear and the edges set, then flip and cook for 1–2 minutes more.', 'Repeat with the remaining batter, buttering the pan as needed. Serve warm with maple syrup.']
+  },
+  {
+    id: 'bowl', name: 'Crispy Chickpea Grain Bowl', category: 'Lunch', time: 35, serves: 2,
+    ingredients: ['1 × 400 g tin chickpeas, drained', '2 tbsp olive oil, divided', '1 tsp smoked paprika', '120 g dry quinoa, rinsed', '½ cucumber, diced', '1 avocado, sliced', '2 handfuls baby spinach', '1 lemon', 'Salt and black pepper'],
+    steps: ['Heat the oven to 220°C (200°C fan). Pat the chickpeas dry and toss them on a baking tray with 1 tbsp olive oil, paprika and a pinch of salt. Roast for 25 minutes, shaking the tray halfway.', 'Meanwhile, cook the quinoa according to the packet and let it rest for 5 minutes.', 'Whisk the juice of half the lemon with the remaining oil, salt and pepper. Toss with the quinoa and spinach.', 'Divide among bowls and top with cucumber, avocado and hot chickpeas. Serve with the remaining lemon cut into wedges.']
+  },
+  {
+    id: 'brownies', name: 'Sea Salt Chocolate Brownies', category: 'Dessert', time: 40, serves: 9,
+    ingredients: ['150 g dark chocolate', '125 g unsalted butter', '180 g caster sugar', '2 large eggs', '1 tsp vanilla extract', '75 g plain flour', '20 g cocoa powder', '½ tsp flaky sea salt'],
+    steps: ['Heat the oven to 180°C (160°C fan). Line a 20 cm square tin with baking parchment.', 'Melt the butter and chocolate together over low heat. Let cool slightly. Whisk the eggs, sugar and vanilla until foamy, then whisk in the chocolate mixture.', 'Sift in the flour and cocoa. Fold until no dry streaks remain. Spread the batter in the tin and scatter the salt over the top.', 'Bake for 22–25 minutes, until the edges are set and a skewer in the centre comes out with moist crumbs. Cool completely before slicing.']
+  },
+  {
+    id: 'pasta', name: 'Tomato & Burrata Pasta', category: 'Dinner', time: 30, serves: 4,
+    ingredients: ['350 g spaghetti', '500 g cherry tomatoes', '3 tbsp olive oil', '3 garlic cloves, thinly sliced', '¼ tsp chilli flakes', '1 × 125 g ball burrata', '1 handful fresh basil', 'Salt and black pepper'],
+    steps: ['Bring a large pot of salted water to a boil. Cook the spaghetti until al dente and reserve a mug of pasta water before draining.', 'While the pasta cooks, heat the oil in a wide frying pan over medium-high heat. Add the tomatoes and a pinch of salt. Cook for 8–10 minutes until blistered and soft.', 'Lower the heat and stir in the garlic and chilli flakes for 1 minute. Crush some of the tomatoes with a spoon, then toss in the spaghetti and a splash of pasta water to make a glossy sauce.', 'Season to taste. Serve topped with torn burrata, basil and black pepper.']
+  }
+];
+const navLinks = [...document.querySelectorAll('nav a')];
+const cards = document.querySelector('#cards');
+const dialogue = document.querySelector('#recipe');
+const recipeContent = document.querySelector('#recipe-content');
+
+function render() {
+  const current = navLinks.find(link => link.hash === location.hash) || navLinks[0];
+  const category = current.dataset.category;
+  navLinks.forEach(link => {
+    if (link === current) link.setAttribute('aria-current', 'true');
+    else link.removeAttribute('aria-current');
+  });
+  const shown = category === 'All' ? recipes : recipes.filter(recipe => recipe.category === category);
+  document.querySelector('#collection').textContent = category === 'All' ? 'Explore recipes' : category + ' recipes';
+  document.querySelector('#count').textContent = shown.length + (shown.length === 1 ? ' recipe' : ' recipes');
+  cards.innerHTML = shown.map(recipe => `
+    <article class="card">
+      <img src="${recipe.id}.jpg" alt="" loading="lazy">
+      <section>
+        <p class="eyebrow">${recipe.category}</p>
+        <h3><button type="button" data-recipe="${recipe.id}">${recipe.name}</button></h3>
+        <p class="meta">${recipe.time} min · Serves ${recipe.serves}</p>
+      </section>
+    </article>`).join('');
+}
+
+function showRecipe(recipe) {
+  recipeContent.innerHTML = `
+    <img class="recipe-image" src="${recipe.id}.jpg" alt="">
+    <div class="recipe-body">
+      <p class="eyebrow">${recipe.category}</p>
+      <h2 id="recipe-title">${recipe.name}</h2>
+      <p class="meta">${recipe.time} min · Serves ${recipe.serves}</p>
+      <div class="recipe-columns">
+        <section><h3>Ingredients</h3><ul>${recipe.ingredients.map(item => '<li>' + item + '</li>').join('')}</ul></section>
+        <section><h3>Method</h3><ol>${recipe.steps.map(step => '<li>' + step + '</li>').join('')}</ol></section>
+      </div>
+    </div>`;
+  dialogue.showModal();
+  dialogue.scrollTop = 0;
+}
+
+document.addEventListener('click', event => {
+  const button = event.target.closest('[data-recipe]');
+  if (button) showRecipe(recipes.find(recipe => recipe.id === button.dataset.recipe));
+});
+dialogue.querySelector('.close').addEventListener('click', () => dialogue.close());
+dialogue.addEventListener('click', event => {
+  if (event.target === dialogue) dialogue.close();
+});
+window.addEventListener('hashchange', () => {
+  if (location.hash === '#top') return;
+  render();
+  if (navLinks.some(link => link.hash === location.hash)) {
+    document.querySelector('#recipes').scrollIntoView();
+  }
+});
+render();
+</script>
+</body>
+</html>

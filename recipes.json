@@ -1,0 +1,97 @@
+[
+  {
+    "id": "pancakes",
+    "name": "Blueberry Ricotta Pancakes",
+    "category": "Breakfast",
+    "time": 25,
+    "serves": 4,
+    "ingredients": [
+      "150 g plain flour",
+      "2 tsp baking powder",
+      "1 tbsp caster sugar",
+      "¼ tsp fine salt",
+      "2 eggs",
+      "180 ml milk",
+      "125 g ricotta",
+      "125 g blueberries",
+      "Butter for frying",
+      "Maple syrup to serve"
+    ],
+    "steps": [
+      "Whisk the flour, baking powder, sugar and salt together. In a second bowl, whisk the eggs, milk and ricotta.",
+      "Stir the wet ingredients into the dry ingredients until just combined, then fold in the blueberries.",
+      "Heat a lightly buttered frying pan over medium heat. Add about 60 ml batter per pancake. Cook for 2–3 minutes until bubbles appear and the edges set, then flip and cook for 1–2 minutes more.",
+      "Repeat with the remaining batter, buttering the pan as needed. Serve warm with maple syrup."
+    ]
+  },
+  {
+    "id": "bowl",
+    "name": "Crispy Chickpea Grain Bowl",
+    "category": "Lunch",
+    "time": 35,
+    "serves": 2,
+    "ingredients": [
+      "1 × 400 g tin chickpeas, drained",
+      "2 tbsp olive oil, divided",
+      "1 tsp smoked paprika",
+      "120 g dry quinoa, rinsed",
+      "½ cucumber, diced",
+      "1 avocado, sliced",
+      "2 handfuls baby spinach",
+      "1 lemon",
+      "Salt and black pepper"
+    ],
+    "steps": [
+      "Heat the oven to 220°C (200°C fan). Pat the chickpeas dry and toss them on a baking tray with 1 tbsp olive oil, paprika and a pinch of salt. Roast for 25 minutes, shaking the tray halfway.",
+      "Meanwhile, cook the quinoa according to the packet and let it rest for 5 minutes.",
+      "Whisk the juice of half the lemon with the remaining oil, salt and pepper. Toss with the quinoa and spinach.",
+      "Divide among bowls and top with cucumber, avocado and hot chickpeas. Serve with the remaining lemon cut into wedges."
+    ]
+  },
+  {
+    "id": "brownies",
+    "name": "Sea Salt Chocolate Brownies",
+    "category": "Dessert",
+    "time": 40,
+    "serves": 9,
+    "ingredients": [
+      "150 g dark chocolate",
+      "125 g unsalted butter",
+      "180 g caster sugar",
+      "2 large eggs",
+      "1 tsp vanilla extract",
+      "75 g plain flour",
+      "20 g cocoa powder",
+      "½ tsp flaky sea salt"
+    ],
+    "steps": [
+      "Heat the oven to 180°C (160°C fan). Line a 20 cm square tin with baking parchment.",
+      "Melt the butter and chocolate together over low heat. Let cool slightly. Whisk the eggs, sugar and vanilla until foamy, then whisk in the chocolate mixture.",
+      "Sift in the flour and cocoa. Fold until no dry streaks remain. Spread the batter in the tin and scatter the salt over the top.",
+      "Bake for 22–25 minutes, until the edges are set and a skewer in the centre comes out with moist crumbs. Cool completely before slicing."
+    ]
+  },
+  {
+    "id": "pasta",
+    "name": "Tomato & Burrata Pasta",
+    "category": "Dinner",
+    "time": 30,
+    "serves": 4,
+    "ingredients": [
+      "350 g spaghetti",
+      "500 g cherry tomatoes",
+      "3 tbsp olive oil",
+      "3 garlic cloves, thinly sliced",
+      "¼ tsp chilli flakes",
+      "1 × 125 g ball burrata",
+      "1 handful fresh basil",
+      "Salt and black pepper"
+    ],
+    "steps": [
+      "Bring a large pot of salted water to a boil. Cook the spaghetti until al dente and reserve a mug of pasta water before draining.",
+      "While the pasta cooks, heat the oil in a wide frying pan over medium-high heat. Add the tomatoes and a pinch of salt. Cook for 8–10 minutes until blistered and soft.",
+      "Lower the heat and stir in the garlic and chilli flakes for 1 minute. Crush some of the tomatoes with a spoon, then toss in the spaghetti and a splash of pasta water to make a glossy sauce.",
+      "Season to taste. Serve topped with torn burrata, basil and black pepper."
+    ]
+  }
+]
